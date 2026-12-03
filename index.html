@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>พื้นที่ทบทวนใจ | CBT Five-Area Self-Reflection</title>
+  
+  <!-- Google Fonts: Prompt & Sarabun -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- html2canvas สำหรับบันทึกรูปภาพ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Sarabun', 'sans-serif'],
+            display: ['Prompt', 'sans-serif'],
+          },
+          colors: {
+            cream: {
+              50: '#FDFCFB',
+              100: '#F8F6F1',
+              200: '#EFECE4',
+            },
+            sage: {
+              50: '#F2F6F4',
+              100: '#E2ECE6',
+              200: '#C5D8CD',
+              500: '#6B8E78',
+              600: '#557461',
+              700: '#425B4C',
+            },
+            skysoft: {
+              50: '#F2F7FA',
+              100: '#E1EEF5',
+              200: '#C3DCEB',
+              600: '#4B7B99',
+            },
+            sand: {
+              50: '#FAF7F2',
+              100: '#F5EFE6',
+              200: '#E8DEC8',
+              600: '#8C7456',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F8F6F1;
+      color: #374151;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Prompt', sans-serif;
+    }
+    /* Custom Range Slider */
+    input[type=range] {
+      -webkit-appearance: none;
+      background: transparent;
+    }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      background: #4B7B99;
+      cursor: pointer;
+      margin-top: -7px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+    }
+    input[type=range]::-webkit-slider-runnable-track {
+      width: 100%;
+      height: 6px;
+      cursor: pointer;
+      background: #C3DCEB;
+      border-radius: 999px;
+    }
+    /* Modal Animation */
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.95) translateY(8px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-animate {
+      animation: popIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    /* Print Styles */
+    @media print {
+      body { background-color: #FFFFFF !important; }
+      .no-print { display: none !important; }
+      #summary-section {
+        display: block !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+      #capture-area {
+        box-shadow: none !important;
+        border: 1px solid #E5E7EB !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-sage-200 selection:text-sage-700">
+
+  <!-- Header -->
+  <header class="bg-cream-50/90 backdrop-blur-sm border-b border-cream-200 sticky top-0 z-20 no-print">
+    <div class="max-w-4xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-sage-100 text-sage-600 flex items-center justify-center shadow-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-semibold text-gray-800">พื้นที่ทบทวนใจ</h1>
+          <p class="text-xs text-gray-500">สำรวจเรื่องราวที่เกิดขึ้นผ่านแผนภาพ 5 ส่วน</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-xs bg-sage-50 text-sage-700 px-3 py-1.5 rounded-full border border-sage-200">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          ปลอดภัย 100% ข้อมูลอยู่ในเครื่องเท่านั้น
+        </span>
+        <button type="button" onclick="resetAll()" class="text-xs text-gray-500 hover:text-red-600 px-3 py-1.5 rounded-xl hover:bg-red-50 transition border border-transparent hover:border-red-100">
+          เริ่มใหม่
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-6 sm:py-8">
+
+    <!-- Interactive Hub View (แทนที่แบบสอบถามยาวๆ) -->
+    <div id="hub-view" class="space-y-6 no-print">
+      
+      <!-- Friendly Instruction -->
+      <div class="text-center max-w-xl mx-auto space-y-1.5">
+        <h2 class="text-xl sm:text-2xl font-semibold text-gray-800">วันนี้มีเรื่องอะไรกวนใจอยู่ไหม?</h2>
+        <p class="text-sm text-gray-500">ไม่ต้องรีบตอบทั้งหมด ลองกดเลือกทีละกล่องเพื่อค่อยๆ เล่าเรื่องที่เกิดขึ้นตามลำดับที่อยากเล่าได้เลย</p>
+      </div>
+
+      <!-- Top Button Node: 1. สถานการณ์ (Situation) -->
+      <div class="max-w-xl mx-auto">
+        <button type="button" onclick="openModal('situation')" id="btn-card-situation"
+          class="w-full text-left bg-cream-50 hover:bg-sand-50 border-2 border-sand-200 hover:border-sand-600/50 rounded-3xl p-5 shadow-sm hover:shadow-md transition-all group relative">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-sand-100 text-sand-600 flex items-center justify-center text-2xl shrink-0 group-hover:scale-105 transition">
+                📍
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-heading font-semibold uppercase tracking-wider text-sand-600">จุดเริ่มต้น</span>
+                  <span id="badge-situation" class="hidden text-xs bg-sage-100 text-sage-700 px-2 py-0.5 rounded-full font-medium">✓ บันทึกแล้ว</span>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-800">เหตุการณ์ที่เกิดขึ้น (Situation)</h3>
+                <p id="preview-situation" class="text-sm text-gray-500 line-clamp-1 mt-0.5">กดปุ่มนี้เพื่อเล่าว่าเกิดอะไรขึ้น ที่ไหน กับใคร...</p>
+              </div>
+            </div>
+            <div class="w-9 h-9 rounded-full bg-sand-100/80 text-sand-600 flex items-center justify-center shrink-0 group-hover:bg-sand-600 group-hover:text-white transition">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+              </svg>
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Down Connector Arrow -->
+      <div class="flex flex-col items-center justify-center text-sage-500 -my-2">
+        <span class="text-[11px] font-heading text-gray-400 mb-0.5">ส่งผลให้เกิด 4 ด้านที่เชื่อมโยงกัน</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+        </svg>
+      </div>
+
+      <!-- Hot Cross Bun 4 Interactive Buttons Grid -->
+      <div class="relative grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        
+        <!-- Center Cross Emblem (Desktop) -->
+        <div class="hidden md:flex absolute inset-0 items-center justify-center pointer-events-none z-10">
+          <div class="w-12 h-12 rounded-full bg-cream-50 border-2 border-sage-300 shadow-md flex items-center justify-center text-sage-600" title="ทั้ง 4 ด้านเชื่อมโยงถึงกัน">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Button 2: ความคิด (Thoughts) -->
+        <button type="button" onclick="openModal('thoughts')" id="btn-card-thoughts"
+          class="text-left bg-cream-50 hover:bg-sage-50/70 border-2 border-sage-200 hover:border-sage-500 rounded-3xl p-5 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between min-h-[135px]">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center text-2xl shrink-0 group-hover:scale-105 transition">
+                💭
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-base sm:text-lg font-semibold text-gray-800">ความคิดในหัว</h3>
+                  <span id="badge-thoughts" class="hidden text-xs bg-sage-100 text-sage-700 px-2 py-0.5 rounded-full font-medium">✓ กรอกแล้ว</span>
+                </div>
+                <span class="text-xs text-sage-600">Thoughts & กับดักความคิด</span>
+              </div>
+            </div>
+            <span class="text-xs font-medium text-sage-700 bg-sage-100/80 group-hover:bg-sage-600 group-hover:text-white px-3 py-1.5 rounded-full transition shrink-0">
+              กดเพื่อเล่า
+            </span>
+          </div>
+          <p id="preview-thoughts" class="text-sm text-gray-500 line-clamp-2 mt-3 pl-1">ตอนนั้นเราบอกกับตัวเองว่ายังไงบ้าง...</p>
+        </button>
+
+        <!-- Button 3: อารมณ์ (Emotions) -->
+        <button type="button" onclick="openModal('emotions')" id="btn-card-emotions"
+          class="text-left bg-cream-50 hover:bg-skysoft-50/70 border-2 border-skysoft-200 hover:border-skysoft-600 rounded-3xl p-5 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between min-h-[135px]">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-skysoft-100 text-skysoft-600 flex items-center justify-center text-2xl shrink-0 group-hover:scale-105 transition">
+                💙
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-base sm:text-lg font-semibold text-gray-800">ความรู้สึก / อารมณ์</h3>
+                  <span id="badge-emotions" class="hidden text-xs bg-skysoft-100 text-skysoft-600 px-2 py-0.5 rounded-full font-medium">✓ เลือกแล้ว</span>
+                </div>
+                <span class="text-xs text-skysoft-600">Emotions & ระดับความรู้สึก</span>
+              </div>
+            </div>
+            <span class="text-xs font-medium text-skysoft-600 bg-skysoft-100/80 group-hover:bg-skysoft-600 group-hover:text-white px-3 py-1.5 rounded-full transition shrink-0">
+              กดเลือกอารมณ์
+            </span>
+          </div>
+          <div id="preview-emotions" class="text-sm text-gray-500 mt-3 pl-1 flex flex-wrap gap-1.5">
+            <span>รู้สึกยังไงบ้าง? กดเลือกปุ่มอารมณ์ได้เลย...</span>
+          </div>
+        </button>
+
+        <!-- Button 4: อาการทางร่างกาย (Physical) -->
+        <button type="button" onclick="openModal('physical')" id="btn-card-physical"
+          class="text-left bg-cream-50 hover:bg-sage-50/70 border-2 border-sage-200 hover:border-sage-500 rounded-3xl p-5 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between min-h-[135px]">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center text-2xl shrink-0 group-hover:scale-105 transition">
+                🫀
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-base sm:text-lg font-semibold text-gray-800">อาการทางร่างกาย</h3>
+                  <span id="badge-physical" class="hidden text-xs bg-sage-100 text-sage-700 px-2 py-0.5 rounded-full font-medium">✓ เลือกแล้ว</span>
+                </div>
+                <span class="text-xs text-sage-600">Physical Sensations</span>
+              </div>
+            </div>
+            <span class="text-xs font-medium text-sage-700 bg-sage-100/80 group-hover:bg-sage-600 group-hover:text-white px-3 py-1.5 rounded-full transition shrink-0">
+              กดสำรวจร่างกาย
+            </span>
+          </div>
+          <div id="preview-physical" class="text-sm text-gray-500 mt-3 pl-1 flex flex-wrap gap-1.5">
+            <span>ร่างกายส่งสัญญาณอะไรไหม เช่น ใจเต้นเร็ว ปวดหัว...</span>
+          </div>
+        </button>
+
+        <!-- Button 5: พฤติกรรม (Behaviors) -->
+        <button type="button" onclick="openModal('behaviors')" id="btn-card-behaviors"
+          class="text-left bg-cream-50 hover:bg-sand-50 border-2 border-sand-200 hover:border-sand-600/60 rounded-3xl p-5 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between min-h-[135px]">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-sand-100 text-sand-600 flex items-center justify-center text-2xl shrink-0 group-hover:scale-105 transition">
+                🏃
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-base sm:text-lg font-semibold text-gray-800">สิ่งที่ทำลงไป</h3>
+                  <span id="badge-behaviors" class="hidden text-xs bg-sage-100 text-sage-700 px-2 py-0.5 rounded-full font-medium">✓ กรอกแล้ว</span>
+                </div>
+                <span class="text-xs text-sand-600">Behaviors & การตอบสนอง</span>
+              </div>
+            </div>
+            <span class="text-xs font-medium text-sand-600 bg-sand-100 group-hover:bg-sand-600 group-hover:text-white px-3 py-1.5 rounded-full transition shrink-0">
+              กดเพื่อเล่า
+            </span>
+          </div>
+          <p id="preview-behaviors" class="text-sm text-gray-500 line-clamp-2 mt-3 pl-1">หลังจากรู้สึกแบบนั้น เราทำอะไร หรือไม่ได้ทำอะไรบ้าง...</p>
+        </button>
+
+      </div>
+
+      <!-- Progress & Generate Summary CTA -->
+      <div class="pt-4 flex flex-col items-center gap-3">
+        <div class="flex items-center gap-2 text-xs text-gray-500">
+          <span>สำรวจไปแล้ว</span>
+          <span id="progress-count" class="font-heading font-semibold text-sage-700 bg-sage-100 px-2.5 py-0.5 rounded-full">0 / 5 ส่วน</span>
+        </div>
+        <button type="button" onclick="generateSummary()"
+          class="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-sage-500 hover:bg-sage-600 text-white font-heading font-medium text-base shadow-md hover:shadow-lg transition flex items-center justify-center gap-2">
+          <span>ดูแผนภาพสรุปทั้งหมด (Hot Cross Bun)</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Summary & Visualization View (Initially Hidden) -->
+    <div id="summary-section" class="hidden space-y-8">
+      
+      <!-- Action Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-cream-50 p-4 rounded-2xl border border-cream-200 no-print">
+        <button type="button" onclick="backToHub()"
+          class="inline-flex items-center gap-1.5 text-sm text-gray-600 hover:text-gray-900 px-3.5 py-2 rounded-xl hover:bg-cream-200/60 transition font-medium">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          กลับไปหน้าวงล้อ 5 ส่วน
+        </button>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="downloadAsImage()"
+            class="inline-flex items-center gap-1.5 text-sm bg-sage-500 hover:bg-sage-600 text-white px-4 py-2 rounded-xl shadow-sm transition font-medium">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            บันทึกรูปภาพ (PNG)
+          </button>
+          <button type="button" onclick="window.print()"
+            class="inline-flex items-center gap-1.5 text-sm bg-white hover:bg-gray-50 text-gray-700 border border-gray-200 px-4 py-2 rounded-xl shadow-sm transition font-medium">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            พิมพ์ / PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Guided Balanced Thought Exercise -->
+      <section class="bg-sage-50 border border-sage-200 rounded-3xl p-6 space-y-4 no-print">
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-sage-500 text-white flex items-center justify-center shrink-0 text-xl">
+            🌱
+          </div>
+          <div class="space-y-1">
+            <h3 class="text-base sm:text-lg font-semibold text-sage-700">ลองชวนตัวเองมองมุมใหม่ (Balanced Thought)</h3>
+            <p class="text-sm text-gray-600">ถ้าถอยออกมาหนึ่งก้าว แล้วใจดีกับตัวเองมากขึ้น เราอยากบอกอะไรกับตัวเองในตอนนี้?</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs text-sage-700">
+          <div class="bg-white/90 rounded-2xl p-3.5 border border-sage-100">
+            <strong>💬 ถ้าเพื่อนสนิทเจอเรื่องนี้</strong><br>เราจะปลอบหรือบอกเพื่อนว่าอย่างไร?
+          </div>
+          <div class="bg-white/90 rounded-2xl p-3.5 border border-sage-100">
+            <strong>🔍 ลองเช็กความจริง</strong><br>มีหลักฐานอะไรที่ค้านกับความคิดลบเมื่อกี้ไหม?
+          </div>
+          <div class="bg-white/90 rounded-2xl p-3.5 border border-sage-100">
+            <strong>🌈 มุมมองอื่นที่เป็นไปได้</strong><br>เรื่องนี้อาจไม่ได้แย่อย่างที่เราคิดไปเองก็ได้นะ
+          </div>
+        </div>
+
+        <textarea id="balanced-thought-input" rows="3" oninput="syncBalancedThought()"
+          class="w-full rounded-2xl border border-sage-200 bg-white p-3.5 text-sm text-gray-700 focus:border-sage-500 focus:ring-2 focus:ring-sage-100 outline-none transition"
+          placeholder="พิมพ์ข้อความให้กำลังใจหรือมุมมองใหม่ของตัวเองที่นี่ (จะแสดงในการ์ดสรุปด้านล่างทันที)..."></textarea>
+      </section>
+
+      <!-- Printable / Exportable Visualization Card -->
+      <div id="capture-area" class="bg-cream-50 border border-cream-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+        
+        <!-- Card Header -->
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-cream-200 pb-4">
+          <div>
+            <span class="text-xs font-heading uppercase tracking-wider text-sage-600 font-semibold">CBT Five-Area Reflection</span>
+            <h2 class="text-xl font-semibold text-gray-800">แผนภาพเชื่อมโยงความคิดและอารมณ์</h2>
+          </div>
+          <div class="text-right text-xs text-gray-400" id="summary-date"></div>
+        </div>
+
+        <!-- Top Node: Situation -->
+        <div class="bg-sand-100/70 border border-sand-200 rounded-2xl p-4 text-center max-w-2xl mx-auto">
+          <div class="text-xs font-heading font-semibold text-sand-600 uppercase tracking-wide mb-1">📍 สถานการณ์ที่เกิดขึ้น (Situation)</div>
+          <p id="sum-situation" class="text-sm text-gray-800 whitespace-pre-line leading-relaxed"></p>
+        </div>
+
+        <!-- Connector Arrow Down -->
+        <div class="flex justify-center -my-2 text-sage-500">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+          </svg>
+        </div>
+
+        <!-- Hot Cross Bun 4-Quadrant Grid -->
+        <div class="relative grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+          
+          <!-- Center Cross Badge -->
+          <div class="hidden md:flex absolute inset-0 items-center justify-center pointer-events-none z-10">
+            <div class="w-12 h-12 rounded-full bg-cream-50 border-2 border-sage-300 shadow-sm flex items-center justify-center text-sage-600">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Quadrant 1: Thoughts -->
+          <div class="bg-white border border-sage-200 rounded-2xl p-5 flex flex-col justify-between space-y-3">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-heading font-semibold text-sage-700 bg-sage-100 px-2.5 py-1 rounded-lg">💭 ความคิด (Thoughts)</span>
+              </div>
+              <p id="sum-thoughts" class="text-sm text-gray-700 whitespace-pre-line leading-relaxed"></p>
+            </div>
+            <div id="sum-distortions-wrapper" class="pt-2 border-t border-gray-100 hidden">
+              <p class="text-xs font-medium text-gray-500 mb-1.5">กับดักทางความคิดที่พบ:</p>
+              <div id="sum-distortions" class="flex flex-wrap gap-1.5"></div>
+            </div>
+          </div>
+
+          <!-- Quadrant 2: Emotions -->
+          <div class="bg-white border border-skysoft-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-heading font-semibold text-skysoft-600 bg-skysoft-100 px-2.5 py-1 rounded-lg">💙 อารมณ์ (Emotions)</span>
+            </div>
+            <div id="sum-emotions" class="space-y-2.5"></div>
+          </div>
+
+          <!-- Quadrant 3: Physical Sensations -->
+          <div class="bg-white border border-sage-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-heading font-semibold text-sage-700 bg-sage-100 px-2.5 py-1 rounded-lg">🫀 อาการทางร่างกาย (Physical)</span>
+            </div>
+            <div id="sum-physical" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <!-- Quadrant 4: Behaviors -->
+          <div class="bg-white border border-sand-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-heading font-semibold text-sand-600 bg-sand-100 px-2.5 py-1 rounded-lg">🏃 พฤติกรรม (Behaviors)</span>
+            </div>
+            <p id="sum-behaviors" class="text-sm text-gray-700 whitespace-pre-line leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- Balanced Thought Display Box -->
+        <div id="sum-balanced-box" class="bg-sage-100/70 border border-sage-200 rounded-2xl p-5 space-y-1.5 hidden">
+          <div class="flex items-center gap-2 text-sage-700 font-heading font-semibold text-sm">
+            <span>🌱 มุมมองใหม่ที่ใจดีกับตัวเองขึ้น (Balanced Thought)</span>
+          </div>
+          <p id="sum-balanced-text" class="text-sm text-gray-800 whitespace-pre-line leading-relaxed pl-6"></p>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Interactive Modal Overlay (หน้าต่างกดเข้าไปกรอกทีละส่วน) -->
+  <div id="modal-overlay" class="fixed inset-0 bg-gray-900/40 backdrop-blur-xs z-50 hidden items-center justify-center p-4 no-print" onclick="if(event.target===this) closeModal()">
+    <div class="bg-cream-50 border border-cream-200 rounded-3xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-xl modal-animate overflow-hidden">
+      
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-white border-b border-cream-200 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <span id="modal-icon" class="text-2xl"></span>
+          <div>
+            <h3 id="modal-title" class="text-lg font-semibold text-gray-800"></h3>
+            <p id="modal-subtitle" class="text-xs text-gray-500"></p>
+          </div>
+        </div>
+        <button type="button" onclick="closeModal()" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Body (Scrollable) -->
+      <div class="p-6 overflow-y-auto space-y-5 flex-grow">
+        
+        <!-- Section 1: Situation -->
+        <div id="modal-body-situation" class="hidden space-y-3">
+          <label class="block text-sm font-medium text-gray-700">เล่าเหตุการณ์ที่เกิดขึ้นแบบสั้นๆ (เกิดอะไรขึ้น ที่ไหน กับใคร?)</label>
+          <textarea id="input-situation" rows="4"
+            class="w-full rounded-2xl border border-gray-200 bg-white p-4 text-sm text-gray-700 focus:border-sand-600 focus:ring-2 focus:ring-sand-100 outline-none transition"
+            placeholder="เช่น ตอนพักกลางวันเพื่อนเดินผ่านไปโดยไม่ทัก ทั้งที่ปกติเดินด้วยกันตลอด..."></textarea>
+        </div>
+
+        <!-- Section 2: Thoughts -->
+        <div id="modal-body-thoughts" class="hidden space-y-4">
+          <div class="space-y-2">
+            <label class="block text-sm font-medium text-gray-700">ตอนนั้นมีประโยคหรือความคิดอะไรแวบเข้ามาในหัวบ้าง?</label>
+            <textarea id="input-thoughts" rows="3"
+              class="w-full rounded-2xl border border-gray-200 bg-white p-4 text-sm text-gray-700 focus:border-sage-500 focus:ring-2 focus:ring-sage-100 outline-none transition"
+              placeholder="เช่น เพื่อนต้องโกรธเราแน่ๆ เลย หรือเราทำอะไรผิดไปหรือเปล่า..."></textarea>
+          </div>
+          
+          <div class="pt-2 border-t border-cream-200">
+            <p class="text-sm font-heading font-medium text-gray-700 mb-2">ความคิดนี้แอบติด "กับดักความคิด" ข้อไหนบ้างไหม? <span class="font-normal text-gray-500">(เลือกหรือไม่เลือกก็ได้)</span></p>
+            <div id="distortions-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+          </div>
+        </div>
+
+        <!-- Section 3: Emotions -->
+        <div id="modal-body-emotions" class="hidden space-y-4">
+          <p class="text-sm text-gray-600">กดปุ่มเลือกอารมณ์ที่เกิดขึ้น (เลือกได้หลายอารมณ์) แล้วเลื่อนแถบเพื่อบอกว่ามันมากแค่ไหน</p>
+          <div class="flex flex-wrap gap-2" id="emotion-presets"></div>
+          
+          <div class="flex gap-2">
+            <input type="text" id="custom-emotion-input" placeholder="หรือพิมพ์ความรู้สึกอื่นๆ เอง..."
+              class="flex-grow rounded-xl border border-gray-200 bg-white px-3.5 py-2 text-sm focus:border-skysoft-600 outline-none"
+              onkeydown="if(event.key==='Enter'){event.preventDefault(); addCustomEmotion();}">
+            <button type="button" onclick="addCustomEmotion()"
+              class="px-4 py-2 rounded-xl bg-skysoft-100 text-skysoft-600 hover:bg-skysoft-200 text-sm font-medium transition">
+              + เพิ่ม
+            </button>
+          </div>
+
+          <div id="selected-emotions-container" class="space-y-2.5 pt-1"></div>
+        </div>
+
+        <!-- Section 4: Physical -->
+        <div id="modal-body-physical" class="hidden space-y-4">
+          <p class="text-sm text-gray-600">เวลาเจอเรื่องนี้ ร่างกายเรามีอาการอะไรบ้าง? กดปุ่มเลือกได้เลย</p>
+          <div class="flex flex-wrap gap-2" id="physical-presets"></div>
+
+          <div class="flex gap-2">
+            <input type="text" id="custom-physical-input" placeholder="พิมพ์อาการอื่นๆ ที่รู้สึก..."
+              class="flex-grow rounded-xl border border-gray-200 bg-white px-3.5 py-2 text-sm focus:border-sage-500 outline-none"
+              onkeydown="if(event.key==='Enter'){event.preventDefault(); addCustomPhysical();}">
+            <button type="button" onclick="addCustomPhysical()"
+              class="px-4 py-2 rounded-xl bg-sage-100 text-sage-700 hover:bg-sage-200 text-sm font-medium transition">
+              + เพิ่ม
+            </button>
+          </div>
+
+          <div id="selected-physical-display" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- Section 5: Behaviors -->
+        <div id="modal-body-behaviors" class="hidden space-y-3">
+          <label class="block text-sm font-medium text-gray-700">หลังจากคิดและรู้สึกแบบนั้น เราทำอะไรลงไปบ้าง? (หรือเลือกที่จะไม่ทำอะไร)</label>
+          <textarea id="input-behaviors" rows="4"
+            class="w-full rounded-2xl border border-gray-200 bg-white p-4 text-sm text-gray-700 focus:border-sand-600 focus:ring-2 focus:ring-sand-100 outline-none transition"
+            placeholder="เช่น เดินหนีออกมาเงียบๆ ไม่กล้าทักแชทไปถาม นั่งเหม่อทั้งบ่าย..."></textarea>
+        </div>
+
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-3.5 bg-white border-t border-cream-200 flex items-center justify-between gap-2">
+        <button type="button" onclick="saveAndNextModal()" id="modal-next-btn"
+          class="text-sm text-sage-700 hover:bg-sage-50 px-4 py-2 rounded-xl font-medium transition">
+          บันทึก & ไปส่วนถัดไป →
+        </button>
+        <button type="button" onclick="saveAndCloseModal()"
+          class="px-6 py-2.5 rounded-xl bg-sage-500 hover:bg-sage-600 text-white text-sm font-heading font-medium shadow-xs transition">
+          บันทึกและกลับหน้าหลัก
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer & Disclaimer -->
+  <footer class="bg-cream-100 border-t border-cream-200 mt-12 py-6 px-4 text-center text-xs text-gray-500 space-y-2 no-print">
+    <div class="max-w-3xl mx-auto space-y-1.5">
+      <p class="font-medium text-gray-600">
+        หมายเหตุ: พื้นที่นี้เป็นเครื่องมือช่วยทบทวนความรู้สึกเบื้องต้นเท่านั้น ไม่ใช่การวินิจฉัยหรือการรักษาทางการแพทย์
+      </p>
+      <p>
+        หากรู้สึกไม่ไหวหรือต้องการคนรับฟัง สามารถติดต่อ 
+        <a href="tel:1323" class="inline-flex items-center gap-1 font-semibold text-sage-700 underline hover:text-sage-600">
+          สายด่วนสุขภาพจิต โทร. 1323
+        </a> (ฟรีตลอด 24 ชั่วโมง)
+      </p>
+    </div>
+  </footer>
+
+  <!-- Application Logic -->
+  <script>
+    const COGNITIVE_DISTORTIONS = [
+      { id: 'all-or-nothing', title: 'คิดแบบขาวกับดำ (All-or-Nothing)', desc: 'มองว่าถ้าไม่ดีพร้อมก็คือล้มเหลวไปเลย' },
+      { id: 'catastrophizing', title: 'คิดไปในทางเลวร้ายสุดขีด (Catastrophizing)', desc: 'กลัวล่วงหน้าว่าผลจะออกมาแย่ที่สุดเสมอ' },
+      { id: 'jumping-to-conclusions', title: 'ด่วนสรุปไปเอง (Jumping to Conclusions)', desc: 'เดาใจคนอื่นทั้งที่ยังไม่มีหลักฐานชัดเจน' },
+      { id: 'overgeneralization', title: 'เหมารวม (Overgeneralization)', desc: 'เจอเรื่องแย่ครั้งเดียว คิดว่าจะเป็นแบบนี้ตลอดไป' },
+      { id: 'mental-filter', title: 'โฟกัสแต่เรื่องลบ (Mental Filter)', desc: 'มองเห็นแต่จุดผิดพลาดจนลืมเรื่องดีๆ ทั้งหมด' },
+      { id: 'emotional-reasoning', title: 'เอาความรู้สึกตัดสินความจริง (Emotional Reasoning)', desc: 'คิดว่า "รู้สึกแย่ แปลว่าฉันต้องแย่จริงๆ"' },
+      { id: 'should-statements', title: 'ยึดติดคำว่า "ต้อง" (Should Statements)', desc: 'กดดันตัวเองว่าต้องทำได้สมบูรณ์แบบเสมอ' },
+      { id: 'personalization', title: 'โทษตัวเองทุกเรื่อง (Personalization)', desc: 'คิดว่าเรื่องแย่ๆ รอบตัวเป็นความผิดของเราหมด' },
+      { id: 'labeling', title: 'แปะป้ายให้ตัวเอง (Labeling)', desc: 'ตัดสินตัวเองจากความพลาด เช่น "ฉันมันไม่เอาไหน"' }
+    ];
+
+    const EMOTION_PRESETS = ['กังวล', 'เศร้า', 'โกรธ', 'ผิดหวัง', 'กลัว', 'กดดัน', 'เหงา', 'หงุดหงิด', 'รู้สึกผิด', 'ท้อแท้', 'อาย', 'สับสน'];
+    const PHYSICAL_PRESETS = ['ใจเต้นเร็ว', 'หายใจไม่ทั่วท้อง', 'ปวดหัว', 'ตัวเกร็ง / บ่าไหล่ตึง', 'แน่นหน้าอก', 'ปั่นป่วนในท้อง', 'มือสั่น / เหงื่อออก', 'อ่อนเพลีย / หมดแรง', 'นอนไม่หลับ', 'อยากร้องไห้'];
+
+    const MODAL_CONFIG = {
+      situation: { icon: '📍', title: 'เหตุการณ์ที่เกิดขึ้น (Situation)', subtitle: 'เล่าตามความจริงที่เกิดขึ้นโดยยังไม่ตัดสิน', next: 'thoughts' },
+      thoughts: { icon: '💭', title: 'ความคิดในหัว (Thoughts)', subtitle: 'ประโยคหรือภาพที่แวบเข้ามาในตอนนั้น', next: 'emotions' },
+      emotions: { icon: '💙', title: 'ความรู้สึกและอารมณ์ (Emotions)', subtitle: 'เลือกความรู้สึกและระดับความรุนแรง', next: 'physical' },
+      physical: { icon: '🫀', title: 'อาการทางร่างกาย (Physical)', subtitle: 'สัญญาณที่ร่างกายแสดงออกมา', next: 'behaviors' },
+      behaviors: { icon: '🏃', title: 'สิ่งที่ทำลงไป (Behaviors)', subtitle: 'การกระทำหรือการตอบสนองของเรา', next: null }
+    };
+
+    let currentModalSection = null;
+
+    let state = {
+      situation: '',
+      thoughts: '',
+      distortions: [],
+      emotions: [],
+      physical: [],
+      behaviors: '',
+      balancedThought: ''
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadFromLocalStorage();
+      renderDistortions();
+      renderEmotionPresets();
+      renderPhysicalPresets();
+      syncInputsFromState();
+      updateHubPreviews();
+    });
+
+    function saveToLocalStorage() {
+      localStorage.setItem('cbt_reflection_draft_v2', JSON.stringify(state));
+    }
+
+    function loadFromLocalStorage() {
+      const saved = localStorage.getItem('cbt_reflection_draft_v2');
+      if (saved) {
+        try {
+          state = { ...state, ...JSON.parse(saved) };
+        } catch (e) {
+          console.error(e);
+        }
+      }
+    }
+
+    function syncInputsFromState() {
+      document.getElementById('input-situation').value = state.situation || '';
+      document.getElementById('input-thoughts').value = state.thoughts || '';
+      document.getElementById('input-behaviors').value = state.behaviors || '';
+      document.getElementById('balanced-thought-input').value = state.balancedThought || '';
+      renderSelectedEmotions();
+      renderSelectedPhysical();
+    }
+
+    function syncStateFromInputs() {
+      state.situation = document.getElementById('input-situation').value.trim();
+      state.thoughts = document.getElementById('input-thoughts').value.trim();
+      state.behaviors = document.getElementById('input-behaviors').value.trim();
+    }
+
+    // Modal Controls
+    function openModal(section) {
+      currentModalSection = section;
+      const cfg = MODAL_CONFIG[section];
+      
+      document.getElementById('modal-icon').textContent = cfg.icon;
+      document.getElementById('modal-title').textContent = cfg.title;
+      document.getElementById('modal-subtitle').textContent = cfg.subtitle;
+
+      // Hide all bodies, show target
+      ['situation', 'thoughts', 'emotions', 'physical', 'behaviors'].forEach(sec => {
+        document.getElementById(`modal-body-${sec}`).classList.add('hidden');
+      });
+      document.getElementById(`modal-body-${section}`).classList.remove('hidden');
+
+      // Show/hide Next button
+      const nextBtn = document.getElementById('modal-next-btn');
+      if (cfg.next) {
+        nextBtn.classList.remove('hidden');
+      } else {
+        nextBtn.classList.add('hidden');
+      }
+
+      const overlay = document.getElementById('modal-overlay');
+      overlay.classList.remove('hidden');
+      overlay.classList.add('flex');
+    }
+
+    function saveAndCloseModal() {
+      syncStateFromInputs();
+      saveToLocalStorage();
+      updateHubPreviews();
+      closeModal();
+    }
+
+    function saveAndNextModal() {
+      syncStateFromInputs();
+      saveToLocalStorage();
+      updateHubPreviews();
+      const nextSec = MODAL_CONFIG[currentModalSection]?.next;
+      if (nextSec) {
+        openModal(nextSec);
+      } else {
+        closeModal();
+      }
+    }
+
+    function closeModal() {
+      const overlay = document.getElementById('modal-overlay');
+      overlay.classList.add('hidden');
+      overlay.classList.remove('flex');
+      currentModalSection = null;
+    }
+
+    // Update Hub Cards & Previews
+    function updateHubPreviews() {
+      let completedCount = 0;
+
+      // 1. Situation
+      const prevSit = document.getElementById('preview-situation');
+      const badgeSit = document.getElementById('badge-situation');
+      if (state.situation) {
+        prevSit.textContent = state.situation;
+        prevSit.classList.replace('text-gray-500', 'text-gray-800');
+        badgeSit.classList.remove('hidden');
+        completedCount++;
+      } else {
+        prevSit.textContent = 'กดปุ่มนี้เพื่อเล่าว่าเกิดอะไรขึ้น ที่ไหน กับใคร...';
+        prevSit.classList.replace('text-gray-800', 'text-gray-500');
+        badgeSit.classList.add('hidden');
+      }
+
+      // 2. Thoughts
+      const prevTho = document.getElementById('preview-thoughts');
+      const badgeTho = document.getElementById('badge-thoughts');
+      if (state.thoughts || state.distortions.length > 0) {
+        prevTho.textContent = state.thoughts || `เลือกกับดักความคิดไว้ ${state.distortions.length} ข้อ`;
+        prevTho.classList.replace('text-gray-500', 'text-gray-800');
+        badgeTho.classList.remove('hidden');
+        completedCount++;
+      } else {
+        prevTho.textContent = 'ตอนนั้นเราบอกกับตัวเองว่ายังไงบ้าง...';
+        prevTho.classList.replace('text-gray-800', 'text-gray-500');
+        badgeTho.classList.add('hidden');
+      }
+
+      // 3. Emotions
+      const prevEmo = document.getElementById('preview-emotions');
+      const badgeEmo = document.getElementById('badge-emotions');
+      if (state.emotions.length > 0) {
+        prevEmo.innerHTML = state.emotions.map(e => 
+          `<span class="text-xs bg-skysoft-100 text-skysoft-600 font-medium px-2.5 py-0.5 rounded-full">${e.name} ${e.intensity}%</span>`
+        ).join('');
+        badgeEmo.classList.remove('hidden');
+        completedCount++;
+      } else {
+        prevEmo.innerHTML = `<span>รู้สึกยังไงบ้าง? กดเลือกปุ่มอารมณ์ได้เลย...</span>`;
+        badgeEmo.classList.add('hidden');
+      }
+
+      // 4. Physical
+      const prevPhy = document.getElementById('preview-physical');
+      const badgePhy = document.getElementById('badge-physical');
+      if (state.physical.length > 0) {
+        prevPhy.innerHTML = state.physical.map(p => 
+          `<span class="text-xs bg-sage-100 text-sage-700 font-medium px-2.5 py-0.5 rounded-full">${p}</span>`
+        ).join('');
+        badgePhy.classList.remove('hidden');
+        completedCount++;
+      } else {
+        prevPhy.innerHTML = `<span>ร่างกายส่งสัญญาณอะไรไหม เช่น ใจเต้นเร็ว ปวดหัว...</span>`;
+        badgePhy.classList.add('hidden');
+      }
+
+      // 5. Behaviors
+      const prevBeh = document.getElementById('preview-behaviors');
+      const badgeBeh = document.getElementById('badge-behaviors');
+      if (state.behaviors) {
+        prevBeh.textContent = state.behaviors;
+        prevBeh.classList.replace('text-gray-500', 'text-gray-800');
+        badgeBeh.classList.remove('hidden');
+        completedCount++;
+      } else {
+        prevBeh.textContent = 'หลังจากรู้สึกแบบนั้น เราทำอะไร หรือไม่ได้ทำอะไรบ้าง...';
+        prevBeh.classList.replace('text-gray-800', 'text-gray-500');
+        badgeBeh.classList.add('hidden');
+      }
+
+      document.getElementById('progress-count').textContent = `${completedCount} / 5 ส่วน`;
+    }
+
+    // Cognitive Distortions
+    function renderDistortions() {
+      const container = document.getElementById('distortions-list');
+      container.innerHTML = COGNITIVE_DISTORTIONS.map(item => {
+        const isChecked = state.distortions.includes(item.title);
+        return `
+          <label class="flex items-start gap-2.5 p-3 rounded-2xl border ${isChecked ? 'bg-sage-50 border-sage-400' : 'bg-white border-gray-200'} hover:border-sage-300 cursor-pointer transition">
+            <input type="checkbox" value="${item.title}" ${isChecked ? 'checked' : ''}
+              onchange="toggleDistortion('${item.title}', this)"
+              class="mt-1 rounded text-sage-600 focus:ring-sage-500">
+            <div class="text-xs leading-snug">
+              <div class="font-medium text-gray-800">${item.title}</div>
+              <div class="text-gray-500 mt-0.5">${item.desc}</div>
+            </div>
+          </label>
+        `;
+      }).join('');
+    }
+
+    function toggleDistortion(title, checkbox) {
+      if (checkbox.checked) {
+        if (!state.distortions.includes(title)) state.distortions.push(title);
+      } else {
+        state.distortions = state.distortions.filter(d => d !== title);
+      }
+      renderDistortions();
+      saveToLocalStorage();
+    }
+
+    // Emotions
+    function renderEmotionPresets() {
+      const container = document.getElementById('emotion-presets');
+      container.innerHTML = EMOTION_PRESETS.map(emotion => {
+        const isSelected = state.emotions.some(e => e.name === emotion);
+        return `
+          <button type="button" onclick="toggleEmotionPreset('${emotion}')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-medium transition border ${
+              isSelected 
+                ? 'bg-skysoft-600 text-white border-skysoft-600 shadow-xs' 
+                : 'bg-white text-gray-600 border-gray-200 hover:border-skysoft-300'
+            }">
+            ${isSelected ? '✓ ' : '+ '}${emotion}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleEmotionPreset(name) {
+      const exists = state.emotions.find(e => e.name === name);
+      if (exists) {
+        state.emotions = state.emotions.filter(e => e.name !== name);
+      } else {
+        state.emotions.push({ name, intensity: 50 });
+      }
+      renderEmotionPresets();
+      renderSelectedEmotions();
+      saveToLocalStorage();
+    }
+
+    function addCustomEmotion() {
+      const input = document.getElementById('custom-emotion-input');
+      const val = input.value.trim();
+      if (!val) return;
+      if (!state.emotions.some(e => e.name === val)) {
+        state.emotions.push({ name: val, intensity: 50 });
+      }
+      input.value = '';
+      renderEmotionPresets();
+      renderSelectedEmotions();
+      saveToLocalStorage();
+    }
+
+    function updateEmotionIntensity(index, value) {
+      state.emotions[index].intensity = parseInt(value, 10);
+      document.getElementById(`emotion-val-${index}`).textContent = `${value}%`;
+      saveToLocalStorage();
+    }
+
+    function removeEmotion(index) {
+      state.emotions.splice(index, 1);
+      renderEmotionPresets();
+      renderSelectedEmotions();
+      saveToLocalStorage();
+    }
+
+    function renderSelectedEmotions() {
+      const container = document.getElementById('selected-emotions-container');
+      if (state.emotions.length === 0) {
+        container.innerHTML = `<p class="text-xs text-gray-400 italic text-center py-2">ยังไม่ได้เลือกอารมณ์ กดปุ่มด้านบนเพื่อเลือกได้เลย</p>`;
+        return;
+      }
+
+      container.innerHTML = state.emotions.map((item, idx) => `
+        <div class="bg-white border border-skysoft-200 rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center justify-between sm:w-1/3">
+            <span class="text-sm font-medium text-gray-800">${item.name}</span>
+            <span id="emotion-val-${idx}" class="text-xs font-semibold text-skysoft-600 bg-skysoft-50 px-2 py-0.5 rounded-md">${item.intensity}%</span>
+          </div>
+          <div class="flex items-center gap-3 flex-grow">
+            <input type="range" min="0" max="100" value="${item.intensity}"
+              oninput="updateEmotionIntensity(${idx}, this.value)"
+              class="w-full">
+            <button type="button" onclick="removeEmotion(${idx})" class="text-gray-400 hover:text-red-500 p-1">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Physical Sensations
+    function renderPhysicalPresets() {
+      const container = document.getElementById('physical-presets');
+      container.innerHTML = PHYSICAL_PRESETS.map(item => {
+        const isSelected = state.physical.includes(item);
+        return `
+          <button type="button" onclick="togglePhysicalPreset('${item}')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-medium transition border ${
+              isSelected 
+                ? 'bg-sage-600 text-white border-sage-600 shadow-xs' 
+                : 'bg-white text-gray-600 border-gray-200 hover:border-sage-300'
+            }">
+            ${isSelected ? '✓ ' : '+ '}${item}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function togglePhysicalPreset(name) {
+      if (state.physical.includes(name)) {
+        state.physical = state.physical.filter(p => p !== name);
+      } else {
+        state.physical.push(name);
+      }
+      renderPhysicalPresets();
+      renderSelectedPhysical();
+      saveToLocalStorage();
+    }
+
+    function addCustomPhysical() {
+      const input = document.getElementById('custom-physical-input');
+      const val = input.value.trim();
+      if (!val) return;
+      if (!state.physical.includes(val)) {
+        state.physical.push(val);
+      }
+      input.value = '';
+      renderPhysicalPresets();
+      renderSelectedPhysical();
+      saveToLocalStorage();
+    }
+
+    function renderSelectedPhysical() {
+      const container = document.getElementById('selected-physical-display');
+      const customItems = state.physical.filter(p => !PHYSICAL_PRESETS.includes(p));
+      if (customItems.length === 0) {
+        container.innerHTML = '';
+        return;
+      }
+      container.innerHTML = customItems.map(item => `
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs bg-sage-100 text-sage-700 font-medium">
+          ${item}
+          <button type="button" onclick="togglePhysicalPreset('${item}')" class="hover:text-red-600">&times;</button>
+        </span>
+      `).join('');
+    }
+
+    // Generate Summary
+    function generateSummary() {
+      const hasAnyData = state.situation || state.thoughts || state.emotions.length > 0 || state.physical.length > 0 || state.behaviors;
+      if (!hasAnyData) {
+        alert('ลองกดเข้าไปเล่าเรื่องราวอย่างน้อย 1 กล่องก่อนดูแผนภาพสรุปนะ');
+        return;
+      }
+
+      const now = new Date();
+      document.getElementById('summary-date').textContent = now.toLocaleDateString('th-TH', {
+        year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit'
+      }) + ' น.';
+
+      document.getElementById('sum-situation').textContent = state.situation || '(ไม่ได้ระบุสถานการณ์)';
+      document.getElementById('sum-thoughts').textContent = state.thoughts || '(ไม่ได้ระบุความคิด)';
+      document.getElementById('sum-behaviors').textContent = state.behaviors || '(ไม่ได้ระบุพฤติกรรม)';
+
+      // Distortions
+      const distWrapper = document.getElementById('sum-distortions-wrapper');
+      const distContainer = document.getElementById('sum-distortions');
+      if (state.distortions.length > 0) {
+        distWrapper.classList.remove('hidden');
+        distContainer.innerHTML = state.distortions.map(d => {
+          const shortName = d.split(' (')[0];
+          return `<span class="text-xs bg-sage-50 text-sage-700 border border-sage-200 px-2 py-0.5 rounded-md">${shortName}</span>`;
+        }).join('');
+      } else {
+        distWrapper.classList.add('hidden');
+      }
+
+      // Emotions
+      const emoContainer = document.getElementById('sum-emotions');
+      if (state.emotions.length > 0) {
+        emoContainer.innerHTML = state.emotions.map(e => `
+          <div class="space-y-1">
+            <div class="flex justify-between text-xs font-medium text-gray-700">
+              <span>${e.name}</span>
+              <span class="text-skysoft-600">${e.intensity}%</span>
+            </div>
+            <div class="w-full bg-skysoft-100 rounded-full h-2">
+              <div class="bg-skysoft-600 h-2 rounded-full" style="width: ${e.intensity}%"></div>
+            </div>
+          </div>
+        `).join('');
+      } else {
+        emoContainer.innerHTML = `<p class="text-xs text-gray-400 italic">ไม่ได้ระบุอารมณ์</p>`;
+      }
+
+      // Physical
+      const physContainer = document.getElementById('sum-physical');
+      if (state.physical.length > 0) {
+        physContainer.innerHTML = state.physical.map(p => `
+          <span class="text-xs bg-sage-50 text-sage-700 border border-sage-200 px-3 py-1 rounded-full">${p}</span>
+        `).join('');
+      } else {
+        physContainer.innerHTML = `<p class="text-xs text-gray-400 italic">ไม่ได้ระบุอาการทางร่างกาย</p>`;
+      }
+
+      syncBalancedThought();
+
+      document.getElementById('hub-view').classList.add('hidden');
+      document.getElementById('summary-section').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function syncBalancedThought() {
+      const val = document.getElementById('balanced-thought-input').value.trim();
+      state.balancedThought = val;
+      saveToLocalStorage();
+
+      const box = document.getElementById('sum-balanced-box');
+      const textEl = document.getElementById('sum-balanced-text');
+      if (val) {
+        box.classList.remove('hidden');
+        textEl.textContent = val;
+      } else {
+        box.classList.add('hidden');
+      }
+    }
+
+    function backToHub() {
+      document.getElementById('summary-section').classList.add('hidden');
+      document.getElementById('hub-view').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function resetAll() {
+      if (!confirm('ต้องการล้างข้อมูลทั้งหมดเพื่อเริ่มเรื่องใหม่ใช่ไหม?')) return;
+      localStorage.removeItem('cbt_reflection_draft_v2');
+      state = {
+        situation: '',
+        thoughts: '',
+        distortions: [],
+        emotions: [],
+        physical: [],
+        behaviors: '',
+        balancedThought: ''
+      };
+      syncInputsFromState();
+      renderDistortions();
+      renderEmotionPresets();
+      renderPhysicalPresets();
+      updateHubPreviews();
+      backToHub();
+    }
+
+    function downloadAsImage() {
+      const target = document.getElementById('capture-area');
+      html2canvas(target, {
+        scale: 2,
+        backgroundColor: '#F8F6F1',
+        useCORS: true
+      }).then(canvas => {
+        const link = document.createElement('a');
+        const dateStr = new Date().toISOString().slice(0, 10);
+        link.download = `CBT-Self-Reflection-${dateStr}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      });
+    }
+  </script>
+</body>
+</html>
